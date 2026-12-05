@@ -1,0 +1,10 @@
+﻿VERSIÓN SIMPLIFICADA — VERIFICACIONES DEL 04/12/2026
+Ejecutar-Pruebas.ps1: compilación Release de tres proyectos, salida 0.
+ValidacionesTests.exe: TOTAL 31 pruebas correctas, sin base de datos.
+Verificar-Estructura.py: salida 0; controles/eventos/DataKeys/longitudes y 8 SP correctos.
+Visual Studio: proyecto recargado e iniciado; Usuarios.aspx abrió correctamente.
+Navegador: agregar UsuarioID 1003, consultar/seleccionar y modificar correctos.
+Eliminar usuario: no confirmado; herramienta detenida por verificación de URL.
+CRUD Técnicos tras simplificar: pendiente de repetición manual.
+Procedimientos SQL, ASPX/designer, CSS, Web.config y ZIP anterior: hashes conservados.
+Consultar INFORME_PRUEBAS.md para alcance, respaldo y pendientes.

@@ -1,0 +1,53 @@
+﻿VERSIÓN SIMPLIFICADA — ARCHIVOS PARA MICHELLE
+
+Integrar, comparando antes con las clases existentes:
+
+CapaDatos:
+  CLSUsuarios.cs
+  CLSTecnicos.cs
+CapaLogica:
+  Usuarios_Logica.cs
+  Tecnicos_Logica.cs
+  Validaciones.cs
+  DBconn.cs (reutilizar/adaptar la conexión existente si el grupo ya la tiene)
+CapaPresentacion:
+  Usuarios.aspx, Usuarios.aspx.cs, Usuarios.aspx.designer.cs
+  Tecnicos.aspx, Tecnicos.aspx.cs, Tecnicos.aspx.designer.cs
+  Content/modulos-juan.css
+  Incorporar la conexión Reparaciones en el Web.config del grupo sin reemplazarlo.
+  No copiar PaginaBase.cs: la versión simplificada ya no lo utiliza.
+
+Mantener las referencias Lógica -> Datos y Presentación -> Lógica/Datos.
+Adaptar ProyectoFinal.CapaDatos, ProyectoFinal.CapaLogica y
+ProyectoFinal.CapaPresentacion al convenio del grupo, incluyendo Inherits en ASPX.
+Integrar navegación/MasterPage y el Login del grupo en ambas páginas.
+No reemplazar archivos ni la solución completa de Michelle.
+
+SQL:
+  01_Tablas.sql y 02_Procedimientos.sql sirven de contrato de los módulos.
+  Comparar primero columnas, tipos, IDs, parámetros y procedimientos existentes.
+  No ejecutar instalación en la base del grupo sin revisión y autorización.
+  00 crea solo la base local nueva; no usarlo en una instalación existente.
+  03/04 son pruebas aisladas; 05/06 revisan relaciones y esquema.
+  07 es una propuesta de seis tablas, NO instalada, con autorización desactivada.
+  Los guardas de servidor/base deben adaptarse explícitamente al destino acordado.
+
+Conexión:
+  DBconn lee connectionStrings/Reparaciones en Web.config.
+  Cambiar Data Source e Initial Catalog para el grupo; conservar Windows si aplica.
+  No incluir contraseñas en Git. No usar EvaluacionProgramacion2.
+
+Antes de integrar, seguir Pruebas/PLAN_MANUAL.md.
+El usuario ficticio 1003 (PRUEBA Simplificada Editada) puede seguir en la base local.
+Comprobar el nombre/correo antes de borrar SOLO ese dato de prueba.
+
+Diagrama:
+  DIAGRAMA_SEIS_TABLAS_PROVISIONAL.png es una referencia, no la captura definitiva.
+  DIAGRAMA_E_INTEGRACION.md contiene los pasos para SSMS y la propuesta SQL.
+
+Estado:
+  Compila; 31 pruebas automatizadas pasaron.
+  Usuarios: apertura, agregar, consultar y modificar comprobados en navegador.
+  Eliminar usuario y CRUD Técnicos de esta versión: pendientes de repetición manual.
+  Falta integración/Login/FK reales, regresión y captura definitiva.
+  No se ha publicado nada en GitHub.

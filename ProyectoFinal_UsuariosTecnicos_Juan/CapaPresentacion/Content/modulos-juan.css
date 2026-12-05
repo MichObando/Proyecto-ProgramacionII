@@ -1,0 +1,41 @@
+﻿/* Estilos limitados a .juan-modulos para facilitar su integración. */
+.juan-modulos { margin:0; background:#f2f5fa; color:#192d45; font-family:Segoe UI,Arial,sans-serif; font-size:16px; line-height:1.5; }
+.juan-modulos * { box-sizing:border-box; }
+.juan-modulos .cabecera { background:#122b49; color:white; padding:22px max(24px,calc((100vw - 1240px)/2)); display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.juan-modulos .marca { font-size:18px; font-weight:650; }
+.juan-modulos nav { display:flex; gap:12px; }
+.juan-modulos nav a { color:#e4edfa; padding:9px 15px; text-decoration:none; border-radius:6px; }
+.juan-modulos nav a[aria-current=page] { background:#29496e; color:white; }
+.juan-modulos main { max-width:1288px; padding:36px 24px; margin:auto; }
+.juan-modulos .eyebrow { color:#466284; font-size:12px; letter-spacing:1.4px; font-weight:700; }
+.juan-modulos h1 { font-size:34px; margin:8px 0; line-height:1.2; }
+.juan-modulos .titulo p { color:#52667f; margin:8px 0 28px; }
+.juan-modulos h2 { font-size:20px; margin:0 0 22px; }
+.juan-modulos .paneles { display:grid; grid-template-columns:minmax(290px,360px) minmax(0,1fr); gap:24px; align-items:start; }
+.juan-modulos .tarjeta { background:white; border:1px solid #dce4ef; border-radius:12px; padding:26px; box-shadow:0 4px 14px #122b4907; }
+.juan-modulos .campo { margin-bottom:18px; }
+.juan-modulos .campo label { display:block; font-weight:600; font-size:14px; margin-bottom:6px; }
+.juan-modulos input[type=text] { width:100%; border:1px solid #9cacbf; border-radius:6px; padding:10px 12px; font:inherit; color:inherit; }
+.juan-modulos input:focus-visible,.juan-modulos a:focus-visible { outline:3px solid #73a9eb; outline-offset:3px; }
+.juan-modulos .acciones { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+.juan-modulos input[type=submit] { border-radius:6px; border:1px solid transparent; padding:10px 13px; font:600 14px Segoe UI,Arial,sans-serif; cursor:pointer; white-space:normal; }
+.juan-modulos .primario { background:#1558a6; color:white; }
+.juan-modulos .secundario { background:#eaf0f8; color:#254566; }
+.juan-modulos .peligro { background:#fff0f1; color:#a02236; border-color:#efbdc5 !important; }
+.juan-modulos input:disabled { opacity:.45; cursor:not-allowed; }
+.juan-modulos .ayuda,.juan-modulos footer { color:#596c83; font-size:13px; }
+.juan-modulos .lista-cabecera { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:22px; }
+.juan-modulos .lista-cabecera h2 { margin:0; }
+.juan-modulos .tabla-scroll { overflow-x:auto; }
+.juan-modulos .tabla { width:100%; border-collapse:collapse; font-size:14px; }
+.juan-modulos .tabla th { text-align:left; background:#edf2f8; color:#3d5572; padding:13px 12px; }
+.juan-modulos .tabla td { padding:14px 12px; border-bottom:1px solid #e6ebf2; overflow-wrap:anywhere; }
+.juan-modulos .tabla a { color:#1357a5; font-weight:600; }
+.juan-modulos .tabla tr:hover td { background:#f7faff; }
+.juan-modulos .mensaje { display:block; padding:14px 18px; margin-bottom:22px; border:1px solid; border-radius:7px; }
+.juan-modulos .exito { color:#17553d; background:#eaf7f0; border-color:#a1d9bb; }
+.juan-modulos .error { color:#842535; background:#fff0f2; border-color:#efbdc5; }
+.juan-modulos .validacion { color:#a02236; font-size:13px; }
+.juan-modulos footer { margin-top:32px; }
+@media(max-width:920px) { .juan-modulos .paneles { grid-template-columns:1fr; } .juan-modulos .cabecera { flex-wrap:wrap; padding:20px 24px; } }
+@media(max-width:480px) { .juan-modulos main { padding:24px 14px; } .juan-modulos .tarjeta { padding:18px; } .juan-modulos .lista-cabecera { flex-wrap:wrap; } }
