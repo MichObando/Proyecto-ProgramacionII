@@ -1,0 +1,35 @@
+/* Estilos extra del modulo Detalles de reparacion.
+   Se apoyan en modulos-juan.css y usan sus mismos colores. */
+
+/* Campos que la hoja de Juan no cubre: lista, area de texto y fecha */
+.juan-modulos select,
+.juan-modulos textarea,
+.juan-modulos input[type=date] { width:100%; border:1px solid #9cacbf; border-radius:6px; padding:10px 12px; font:inherit; color:inherit; background:white; }
+.juan-modulos textarea { resize:vertical; min-height:84px; }
+.juan-modulos select:focus-visible,
+.juan-modulos textarea:focus-visible { outline:3px solid #73a9eb; outline-offset:3px; }
+.juan-modulos .campo-doble { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+
+/* Resumen superior */
+.juan-modulos .resumen { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; margin-bottom:24px; }
+.juan-modulos .resumen-item { background:white; border:1px solid #dce4ef; border-left:5px solid #1558a6; border-radius:12px; padding:16px 20px; color:#52667f; font-size:14px; }
+.juan-modulos .resumen-item.proceso { border-left-color:#c77c00; }
+.juan-modulos .resumen-item.terminado { border-left-color:#1f8a5b; }
+.juan-modulos .resumen-numero { display:block; font-size:30px; font-weight:700; color:#192d45; line-height:1.1; }
+
+/* Filtro en la cabecera de la lista */
+.juan-modulos .filtro { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.juan-modulos .filtro label { font-weight:600; font-size:14px; }
+.juan-modulos .filtro select { width:auto; min-width:220px; padding:8px 10px; }
+
+/* Estado con color */
+.juan-modulos .estado { display:inline-block; padding:3px 10px; border-radius:999px; font-size:13px; font-weight:600; white-space:nowrap; }
+.juan-modulos .estado.proceso { background:#fff4e0; color:#8a5600; }
+.juan-modulos .estado.terminado { background:#eaf7f0; color:#17553d; }
+
+/* Fila seleccionada y boton "terminado" */
+.juan-modulos .tabla tr.seleccionada td { background:#eef5ff; }
+.juan-modulos .exito-btn { background:#eaf7f0; color:#17553d; border-color:#a1d9bb !important; }
+
+@media(max-width:920px) { .juan-modulos .resumen { grid-template-columns:1fr; } }
+@media(max-width:480px) { .juan-modulos .campo-doble { grid-template-columns:1fr; } .juan-modulos .filtro select { min-width:0; width:100%; } }
