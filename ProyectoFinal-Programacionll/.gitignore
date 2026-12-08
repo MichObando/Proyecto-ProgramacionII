@@ -1,0 +1,8 @@
+.vs/
+**/.vs/
+*.suo
+*.user
+*.vsidx
+**/bin/
+**/obj/
+*.cache
