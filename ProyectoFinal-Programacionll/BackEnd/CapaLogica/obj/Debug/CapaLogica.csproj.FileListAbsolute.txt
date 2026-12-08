@@ -1,0 +1,9 @@
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\bin\CapaLogica.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\bin\CapaLogica.pdb
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\bin\CapaDatos.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\bin\CapaDatos.pdb
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\obj\Debug\CapaLogica.csproj.AssemblyReference.cache
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\obj\Debug\CapaLogica.csproj.CoreCompileInputs.cache
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\obj\Debug\CapaLogica.csproj.Up2Date
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\obj\Debug\CapaLogica.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\BackEnd\CapaLogica\obj\Debug\CapaLogica.pdb
