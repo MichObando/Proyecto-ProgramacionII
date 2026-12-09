@@ -1,0 +1,12 @@
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaPresentacion.dll.config
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaPresentacion.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaPresentacion.pdb
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaDatos.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaLogica.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaDatos.pdb
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\bin\CapaLogica.pdb
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.AssemblyReference.cache
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\obj\Debug\CapaPresentacion.csproj.CoreCompileInputs.cache
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\obj\Debug\CapaPres.61CA7C38.Up2Date
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\obj\Debug\CapaPresentacion.dll
+C:\Users\oband\Documents\ProyectoFinal-Programacionll\SistemaReparaciones\CapaPresentacion\obj\Debug\CapaPresentacion.pdb

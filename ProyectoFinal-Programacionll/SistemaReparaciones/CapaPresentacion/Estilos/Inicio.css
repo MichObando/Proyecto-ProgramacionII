@@ -1,0 +1,82 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #363636;
+    color: #FFFFFF;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.inicio-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #474747;
+    border: 1px solid #555555;
+    border-radius: 14px;
+    padding: 35px;
+}
+
+.inicio-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+    .inicio-header p {
+        color: #A8A7A7;
+        margin-top: 8px;
+    }
+
+.bienvenida {
+    margin-bottom: 35px;
+}
+
+    .bienvenida h2,
+    .modulos h2 {
+        margin-bottom: 12px;
+    }
+
+    .bienvenida span {
+        color: #A8A7A7;
+    }
+
+.modulos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.modulo {
+    display: block;
+    padding: 25px;
+    background: #363636;
+    border: 1px solid #A8A7A7;
+    border-radius: 8px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-align: center;
+}
+
+    .modulo:hover {
+        background: #CC527A;
+    }
+
+.logout-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 30px;
+    background: #E8175D;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+    .logout-button:hover {
+        background: #CC527A;
+    }

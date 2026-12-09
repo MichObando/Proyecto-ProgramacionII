@@ -1,0 +1,188 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #363636;
+    color: #FFFFFF;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.detalles-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #474747;
+    border: 1px solid #555555;
+    border-radius: 14px;
+    padding: 35px;
+}
+
+.detalles-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+    .detalles-header h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .detalles-header p {
+        color: #A8A7A7;
+        font-size: 15px;
+    }
+
+.formulario {
+    background: #363636;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+    .formulario h2,
+    .tabla h2 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #666666;
+    border-radius: 6px;
+    background: #474747;
+    color: #FFFFFF;
+    font-size: 14px;
+    outline: none;
+}
+
+    .form-control:focus {
+        border-color: #E8175D;
+    }
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-guardar,
+.btn-eliminar,
+.btn-limpiar,
+.btn-seleccionar,
+.btn-volver {
+    border: none;
+    border-radius: 6px;
+    padding: 11px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-guardar {
+    background: #E8175D;
+    color: #FFFFFF;
+}
+
+    .btn-guardar:hover {
+        background: #CC527A;
+    }
+
+.btn-eliminar {
+    background: #D06667;
+    color: #FFFFFF;
+}
+
+    .btn-eliminar:hover {
+        background: #B84C4D;
+    }
+
+.btn-limpiar {
+    background: #666666;
+    color: #FFFFFF;
+}
+
+    .btn-limpiar:hover {
+        background: #555555;
+    }
+
+.mensaje {
+    display: block;
+    margin-top: 18px;
+    color: #A8A7A7;
+    font-size: 14px;
+}
+
+.tabla {
+    margin-bottom: 30px;
+    overflow-x: auto;
+}
+
+.tabla-detalles {
+    width: 100%;
+    border-collapse: collapse;
+    background: #363636;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .tabla-detalles th {
+        background: #E8175D;
+        color: #FFFFFF;
+        padding: 13px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .tabla-detalles td {
+        padding: 12px;
+        border-bottom: 1px solid #555555;
+        font-size: 14px;
+    }
+
+    .tabla-detalles tr:hover td {
+        background: #474747;
+    }
+
+.btn-seleccionar {
+    background: #CC527A;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+    .btn-seleccionar:hover {
+        background: #E8175D;
+    }
+
+.btn-volver {
+    display: inline-block;
+    background: #666666;
+    color: #FFFFFF;
+    margin-top: 15px;
+}
+
+    .btn-volver:hover {
+        background: #555555;
+    }
