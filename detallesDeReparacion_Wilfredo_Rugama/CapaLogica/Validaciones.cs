@@ -1,6 +1,4 @@
-// COPIA SIN CAMBIOS del archivo de Juan (ProyectoFinal_UsuariosTecnicos_Juan/CapaLogica/Validaciones.cs).
-// Se incluye solo para que este modulo compile por separado.
-// Al unir los modulos NO se copia: se usa el de Juan.
+
 using System;
 using System.Net.Mail;
 
